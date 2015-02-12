@@ -8,7 +8,7 @@
 2:00 - Missions and Capabilities talks <br/>
 3:30 - Coffee <br/>
 4:00 - Discussion: Which missions/capabilities are most essential for science objectives?
-    * Is advocacy needed for particular missions
+* Is advocacy needed for particular missions
 
 #### Sunday
 
