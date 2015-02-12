@@ -2,14 +2,18 @@
 
 #### Saturday
 
-9:00 - 10:30 Astrophysics Talks: What can we learn with 0, 1, 10, or 100 joint detections? <br/>
-10:30 - Coffee <br/>
-11:00 - 12:00 Discussion: Potential astrophysics projects <br/>
-2:00 - Missions and Capabilities talks <br/>
+9:00 - 10:30 Astrophysics Talks: What can we learn with 0, 1, 10, or 100 joint detections? 
+
+10:30 - Coffee 
+
+11:00 - 12:00 Discussion: Potential astrophysics projects 
+
+2:00 - Missions and Capabilities talks
 * Missions overview
 * Joint searches overview
 
-3:30 - Coffee <br/>
+3:30 - Coffee 
+
 4:00 - Discussion: Which missions/capabilities are most essential for science objectives?
 * Is advocacy needed for particular missions?
 * Are key capabilities being overlooked?
@@ -25,13 +29,15 @@
 
 10:30 - Coffee
 
-11:00 - Small groups Hands-on session
+11:00 - Small groups Hands-on session (1)
 * New data since last meeting:  all TTE, localization products,  large scale LIGO data sets available
 * Observing campaigns given a LIGO sky map 
 * sub-threshold untriggered searches in GBM/LIGO data (already in progress)
 * observation strategy given error box - get together error box people from LIGO Fermi Swift
 * Solicit others - total of 5-6?
 
+1:00 - Lunch/Adjourn
 
+2:00 - Continue small group meetings, as needed
 
 
