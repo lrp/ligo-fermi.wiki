@@ -6,12 +6,31 @@
 10:30 - Coffee <br/>
 11:00 - 12:00 Discussion: Potential astrophysics projects <br/>
 2:00 - Missions and Capabilities talks <br/>
+* Missions overview
+* Joint searches overview
+
 3:30 - Coffee <br/>
 4:00 - Discussion: Which missions/capabilities are most essential for science objectives?
-* Is advocacy needed for particular missions
+* Is advocacy needed for particular missions?
+* Are key capabilities being overlooked?
+
+5:00 - Adjourn
 
 #### Sunday
 
+9:00 - 10:30 Data Products Talks
+* Fermi new data products
+* LIGO Skymaps and events (LOSC?)
+* EM follow-up search overview (New Swift software, tiling strategies, etc)
+
+10:30 - Coffee
+
+11:00 - Small groups Hands-on session
+* New data since last meeting:  all TTE, localization products,  large scale LIGO data sets available
+* Observing campaigns given a LIGO sky map 
+* sub-threshold untriggered searches in GBM/LIGO data (already in progress)
+* observation strategy given error box - get together error box people from LIGO Fermi Swift
+* Solicit others - total of 5-6?
 
 
 
