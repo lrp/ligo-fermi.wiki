@@ -29,15 +29,19 @@
 
 10:30 - Coffee
 
-11:00 - Small groups Hands-on session (1)
+11:00 - Small groups Hands-on (1)
 * New data since last meeting:  all TTE, localization products,  large scale LIGO data sets available
 * Observing campaigns given a LIGO sky map 
 * sub-threshold untriggered searches in GBM/LIGO data (already in progress)
 * observation strategy given error box - get together error box people from LIGO Fermi Swift
 * Solicit others - total of 5-6?
 
-1:00 - Lunch/Adjourn
+12:30 - Lunch
 
-2:00 - Continue small group meetings, as needed
+2:00 - Small group hands-on (2)
+
+3:30 - Report: What was accomplished in small groups?  Action items?
+
+4:00 - Adjourn
 
 
