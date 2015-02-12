@@ -1,6 +1,6 @@
 These are notes from our 1st meeting
 
-<pre>
+
 Fermi-LIGO telecon 11 Feb 2015
 
 
@@ -59,4 +59,3 @@ e) Solicit others - total of 5-6?
 - Larry/Jonah to open up wiki to allow edits by people with accounts
 - Larry/Jonah to provide access to participant lists
 - These notes to be used to establish straw schedule by Friday 13th - all?
-</pre>
