@@ -1,11 +1,9 @@
-These are notes from our 1st meeting
-
-
-Fermi-LIGO telecon 11 Feb 2015
+## Fermi-LIGO telecon 11 Feb 2015
 
 
 Attendees:  Giacomo, Jonah, Judy, Larry, Peter, Valerie
 
+<pre>
 1. Science themes:  
 If we assume the case of joint  GW/GRB detections, what can we do with 
 them? For 0, 1, 10, 100 detections?
@@ -52,10 +50,11 @@ e) Solicit others - total of 5-6?
 - no contributed talks.  Consider soliciting contributed slides to overview talks given by team members on progress in Fermi, LIGO, Swift
 
 
-
 5. Action items:
 - Valerie to contact Brian Metzger.
 - Everyone to consider backups for Brian and other potential speakers - within and outside teams.
 - Larry/Jonah to open up wiki to allow edits by people with accounts
 - Larry/Jonah to provide access to participant lists
 - These notes to be used to establish straw schedule by Friday 13th - all?
+
+</pre>
