@@ -50,7 +50,7 @@ e) Solicit others - total of 5-6?
 4. Decisions:
 - no remote attendance.  Minute taker.  Slides available on wiki.
 - no contributed talks.  Consider soliciting contributed slides to overview talks given by team members on progress in Fermi, LIGO, Swift
-- meet again 12:30 Wednesday 18th, same number 844-467-6272 code 529795
+
 
 
 5. Action items:
