@@ -8,9 +8,11 @@
 
 11:00 - 12:00 Discussion: Potential astrophysics projects that could enhance joint Fermi-LIGO science
 
-2:00 - Current Missions and Capabilities talks
-* Fermi, LIGO, Swift overview
-* Joint searches overview
+2:00 - 3:30 Missions and capabilities: LIGO, Fermi GBM, Fermi LAT
+* Fermi GBM
+* Fermi LAT
+* LIGO coincident searches
+* Possible future missions
 
 3:30 - Coffee 
 
@@ -22,18 +24,21 @@
 
 #### Sunday
 
-9:00 - 10:30 Data Products Talks
-* Fermi new data products
-* LIGO Skymaps and events (LOSC?)
-* EM follow-up search overview (New Swift software, tiling strategies, etc)
+9:00 - 9:30 Astrophysics with joint detections
 
-10:30 - Coffee
+9:30 - 11:00 Joint searches in low-latency
+* LIGO EM follow-up search overview
+* Fermi: new data products
+* Swift tiling software and simulations
 
-11:00 - Small groups Hands-on (1)
-* New data since last meeting:  all TTE, localization products,  large scale LIGO data sets available
-* Observing campaigns given a LIGO sky map 
-* sub-threshold untriggered searches in GBM/LIGO data (already in progress)
-* observation strategy given error box - get together error box people from LIGO Fermi Swift
+11:00 - Coffee
+
+11:30 - Small groups Hands-on (1)
+* Tutorials/discussion on new Fermi data products: all TTE, localization products
+* Tutorials/discussion on LIGO Open Science Center
+* Planning observing campaigns given a LIGO sky map 
+* Sub-threshold untriggered searches in GBM/LIGO data (already in progress)
+* Theory whiteboard session
 * Solicit others - total of 5-6?
 
 12:30 - Lunch
