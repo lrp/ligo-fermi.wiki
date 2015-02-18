@@ -6,15 +6,15 @@
 
 10:30 - Coffee 
 
-11:00 - 12:00 Discussion: Potential astrophysics projects 
+11:00 - 12:00 Discussion: Potential astrophysics projects that could enhance joint Fermi-LIGO science
 
-2:00 - Missions and Capabilities talks
-* Missions overview
+2:00 - Current Missions and Capabilities talks
+* Fermi, LIGO, Swift overview
 * Joint searches overview
 
 3:30 - Coffee 
 
-4:00 - Discussion: Which missions/capabilities are most essential for science objectives?
+4:00 - Discussion: Which current & future missions/capabilities are most essential for science objectives?
 * Is advocacy needed for particular missions?
 * Are key capabilities being overlooked?
 
