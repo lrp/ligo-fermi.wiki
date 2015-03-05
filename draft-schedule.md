@@ -5,7 +5,7 @@
 9:00 - 10:30 Astrophysics Talks: What can we learn with 0, 1, 10, or 100 joint detections? 
  
   * 09h00 - Karelle Siellez on e/m LIGO predictions?
-  * 09h30 - do we have anyone else?
+  * 09h30 - do we have anyone else?  Sterl has been invited - no word yet.  Could also ask Sathya.
 
 10:30 - Coffee 
 
@@ -16,7 +16,7 @@
 2:00 - 3:30 Missions and capabilities: LIGO, Fermi GBM, Fermi LAT
 * Fermi GBM - Adam Goldstein, summary GBM talk
 * Fermi LAT - Giacomo Vianello - blind search, localization etc.
-* LIGO coincident searches -
+* LIGO coincident searches - Dipongkar Talukder
 
 3:30 - Coffee 
 
@@ -33,9 +33,9 @@
  * 09h00  Daniel Holz  - he  mentioned talking on main topic and also on something he's working on, the localization/mass gap.
 
 9:30 - 11:00 Joint searches in low-latency
-* LIGO EM follow-up search overview
- * 09h30 - Leo Singer - summary of iPTF follow up of GBM error boxes - and pitfalls!
- *  09h50 - Jordan Camp - summmary of LIGO sub-threshold-GBM search plus future implementation
+* LIGO EM follow-up search overview - Peter Shawhan
+ * 09h30 - Leo Singer - summary of iPTF follow up of GBM error boxes - and pitfalls! (?? JBK)
+ *  09h50 - Jordan Camp - summmary of LIGO sub-threshold-GBM search plus future implementation (?? JBK)
 * Fermi: new data products
  *  09h50 - Michael Briggs - CTTE, summary of untriggered search (is this a good place?), localization contours.  Is this better for tutorial session with just a description of untriggered search here?
 * Swift tiling software and simulations
@@ -44,8 +44,7 @@
 11:00 - Coffee
 
 11:30 - Small groups Hands-on (1)
-* Tutorials/discussion on new Fermi data products: all TTE, localization products
-* Tutorials/discussion on LIGO Open Science Center
+* Working with GBM Notices and Circulars
 * Planning observing campaigns given a LIGO sky map 
 * Sub-threshold untriggered searches in GBM/LIGO data (already in progress)
 * Theory whiteboard session
