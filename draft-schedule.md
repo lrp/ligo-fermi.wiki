@@ -5,7 +5,7 @@
 9:00 - 10:30 Astrophysics Talks: What can we learn with 0, 1, 10, or 100 joint detections? 
  
   * 09h00 - Karelle Siellez on e/m LIGO predictions?
-  * 09h30 - do we have anyone else?  Sterl has been invited - no word yet.  Could also ask Sathya.
+  * 09h30 - do we have anyone else?  Curt & Sterl have been invited - no word yet.  Could also ask Sathya.
 
 10:30 - Coffee 
 
