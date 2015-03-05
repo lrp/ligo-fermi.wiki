@@ -9,8 +9,9 @@
 
 10:30 - Coffee 
 
-11:00 - 12:00 Discussion: Potential astrophysics projects that could enhance joint Fermi-LIGO science
-  * 11h00 - Jordan Camp - HE precursors from crust-cracking (?? JBK)
+11:00 - 12:00 Discussion: Potential astrophysics projects that could enhance joint Fermi-LIGO science (Larry)
+  * List other possible topics on web site
+  * 11h00 - Jordan Camp - HE precursors from crust-cracking 
   * 11h?? GBM-Swift short GRB populations - Eric Burns (this can be elsewhere but should be somewhere!) 
 
 2:00 - 3:30 Missions and capabilities: LIGO, Fermi GBM, Fermi LAT
