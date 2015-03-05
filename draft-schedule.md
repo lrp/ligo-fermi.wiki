@@ -36,12 +36,13 @@
 
 9:30 - 11:00 Joint searches in low-latency
 * LIGO EM follow-up search overview - Peter Shawhan
- * 09h30 - Leo Singer - summary of iPTF follow up of GBM error boxes - and pitfalls! (?? JBK)
- *  09h50 - Jordan Camp - summmary of LIGO sub-threshold-GBM search plus future implementation (?? JBK)
+ * 9:30 - Peter
+ * 09:50 - Leo Singer - summary of iPTF follow up of GBM error boxes - and pitfalls! (?? JBK)
+ *  10:10 - Jordan Camp - summmary of LIGO sub-threshold-GBM search plus future implementation (?? JBK)
 * Fermi: new data products
- *  09h50 - Michael Briggs - CTTE, summary of untriggered search (is this a good place?), localization contours.  Is this better for tutorial session with just a description of untriggered search here?
+ *  10h20 - Michael Briggs - CTTE, summary of untriggered search (is this a good place?), localization contours.  Is this better for tutorial session with just a description of untriggered search here?
 * Swift tiling software and simulations
-  * 10h10 - Judy
+  * 10h40 - Judy
 
 11:00 - Coffee
 
