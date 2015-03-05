@@ -17,6 +17,7 @@
 * Fermi GBM - Adam Goldstein, summary GBM talk
 * Fermi LAT - Giacomo Vianello - blind search, localization etc.
 * LIGO coincident searches - Dipongkar Talukder
+* Swift - does Jamie/John want to give a summary?
 
 3:30 - Coffee 
 
