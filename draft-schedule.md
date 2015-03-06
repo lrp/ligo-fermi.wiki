@@ -11,9 +11,9 @@
 10:30 - Coffee 
 
 11:00 - 12:00 Discussion: Potential astrophysics projects that could enhance joint Fermi-LIGO science (Larry)
-  * This is meant as a discussion session. If you have a slide or two on the following topics please let the organizers know:  Characterization of joint signatures - what do detections tell us, e.g., energetics, lightcurves signature of circumburst density?  What science can we do with different numbers of detections?  Magnetar model of GRBs - what are the  predictions for GW? Big questions in astrophysics - what can GW tell us about GRBs?, Population modeling, Binary merger simulations,  Constraining total energy in GRBs through beaming - jet breaks?  Beaming/collimation of short GRBs.  
-  * 11h00 - Jordan Camp - HE precursors from crust-cracking 
-  * 11h?? GBM-Swift short GRB populations - Eric Burns
+  * This is meant as a discussion session. If you have a slide or two on the following topics please let the organizers know (we have two people/topics below to start the ideas flowing):  Characterization of joint signatures - what do detections tell us, e.g., energetics, lightcurves signature of circumburst density?  What science can we do with different numbers of detections?  Magnetar model of GRBs - what are the  predictions for GW? Big questions in astrophysics - what can GW tell us about GRBs?, Population modeling, Binary merger simulations,  Constraining total energy in GRBs through beaming - jet breaks?  Beaming/collimation of short GRBs.  
+  * Jordan Camp - HE precursors from crust-cracking 
+  * GBM-Swift short GRB populations - Eric Burns
 
 12:00 or so: Lunch
 
@@ -34,6 +34,8 @@
 
 #### Sunday
 
+* Science talk on pulsars TBD speaker and time TBC
+
 9:00 - 9:30 Astrophysics with joint detections
  * 09h00  Daniel Holz  -  main topic and the localization/mass gap.
 
@@ -52,11 +54,12 @@
 11:30 - Small groups Hands-on (1)
 * Working with GBM Notices and Circulars - Valerie to give presentation and solicit input - if time before lunch this will be in plenary.
 * Planning observing campaigns given a LIGO sky map 
-* Sub-threshold untriggered searches in GBM/LIGO data (already in progress)
+* Sub-threshold untriggered searches in GBM/LIGO data
 * Theory whiteboard session
 * Other topics as determined by participants
 
 12:30 - Lunch
+
 
 2:00 - Small group hands-on (2)
 
